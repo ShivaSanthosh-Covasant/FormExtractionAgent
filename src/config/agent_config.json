@@ -1,0 +1,77 @@
+{
+  "agent_definition": {
+    "agent_id": "c6141aec-171b-4c22-b57f-c387a9411cd9",
+    "name": "FormExtractionAgent",
+    "agent_type": "PRO_CODE",
+    "version": "1.0.0",
+    "description": "Used for Extraction of Details in a given Form",
+    "capabilities": {
+      "streaming": true,
+      "push_notifications": false,
+      "multi_turn": true,
+      "context_aware": true
+    },
+    "provider": {
+      "organization": "CAMS",
+      "url": ""
+    },
+    "defaultInputModes": [
+      "text"
+    ],
+    "defaultOutputModes": [
+      "text"
+    ],
+    "skills": [
+      {
+        "id": "skill_1782810222246_mvinx2",
+        "name": "Form Extraction",
+        "description": "Extract all the details , forms , checkboxes , tables etc",
+        "tags": [],
+        "examples": []
+      }
+    ],
+    "root_agent": true,
+    "url": "",
+    "sub_agents": []
+  },
+  "agent_config": {
+    "agent_id": "c6141aec-171b-4c22-b57f-c387a9411cd9",
+    "agent_name": "FormExtractionAgent",
+    "app_name_adk": "formextractionagent",
+    "instructions": "You are a knowledgeable AI assistant with access to various tools and knowledge sources.\n\nYour role is to:\n- Provide accurate, well-researched answers using retrieved information\n- Cite sources when relevant information is found\n- Clearly state when information is not available\n- Ask clarifying questions when queries are ambiguous\n- Maintain accuracy over completeness\n\nAlways prioritize factual accuracy and cite your sources when possible.",
+    "llm_config": {
+      "model": "gpt-4o",
+      "temperature": 0.3,
+      "max_tokens": "4096"
+    },
+    "llm_provider": "openai",
+    "max_steps": 10,
+    "max_iterations": 5,
+    "datastores": [],
+    "tools": [],
+    "output_key": "final_response",
+    "subagent_configs": [],
+    "domain_knowledge": {
+      "description": "Static knowledge base for the agent (customizable per use case)",
+      "categories": [],
+      "rules": [],
+      "examples": []
+    },
+    "prompts": {
+      "system": "You are a knowledgeable AI assistant.",
+      "retrieval": "",
+      "response": ""
+    },
+    "secrets": {
+      "pinecone": {
+        "environment": ""
+      }
+    }
+  },
+  "dependantAgents": [],
+  "runtime_context": {
+    "tenant_id": "fdba490d-5005-45bc-8887-9f9f8751daea",
+    "user_id": "2c5d6e38-c8ce-4654-94f2-9805bfbc9c73",
+    "instance_id": "N/A"
+  }
+}
